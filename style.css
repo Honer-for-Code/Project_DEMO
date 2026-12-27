@@ -1,0 +1,39 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: arial,san-sarif;
+}
+header{
+    background: #ff0000;
+    text-align: center;
+}
+h1{
+    text-transform: bolder;
+    font-size: 36px;
+    color: rgb(0, 0, 0);
+}
+main{
+    margin-top: 20px;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 500px;
+    flex-direction: column;
+    width: 100vw;
+}
+label{
+    font-size: 18px;
+    
+}
+input{
+    font-size: 14px;
+}
+marquee{
+    color: red;
+}
+footer{
+    background: #307071;
+    text-align: center;
+}
